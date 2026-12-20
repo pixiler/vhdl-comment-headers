@@ -1,0 +1,30 @@
+{
+  "name": "vhdl-comment-skills",
+  "owner": {
+    "name": "pixiler"
+  },
+  "metadata": {
+    "description": "Agent skills for readable VHDL",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vhdl-comment-headers",
+      "source": "./",
+      "description": "Explanatory comment headers for VHDL entities, processes and instances, with a check that the code did not change",
+      "version": "1.0.0",
+      "author": {
+        "name": "pixiler"
+      },
+      "keywords": [
+        "vhdl",
+        "documentation",
+        "comments",
+        "fpga",
+        "hdl",
+        "code-quality"
+      ],
+      "category": "documentation"
+    }
+  ]
+}
